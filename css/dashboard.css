@@ -1,0 +1,4 @@
+/* Dashboard components share the base tokens from style.css. */
+.page-intro { margin-bottom: 25px; }
+.page-intro h1 { font-size: 2.6rem; margin-bottom: 8px; }
+.page-intro p { color: var(--muted); margin: 0; }
